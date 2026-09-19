@@ -70,7 +70,20 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_issues|31699609|40002384|65496d60-1547-4bcd-b7ab-461b87a7166c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_issues|31704309|40512386|17f01048-0206-4280-ad0f-5eacfb7bd19e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_issues|31704309|40512386|b2676c16-acd8-4b9b-987d-f862860e1e6e|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -610,6 +623,30 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -648,6 +685,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -657,13 +702,18 @@
       {
         "filename": "MDC_LED_Keychain.kicad_sch",
         "name": "MDC_LED_Keychain",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "4fe67816-fbf2-42e4-b485-86465689f61b"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "SW1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "4fe67816-fbf2-42e4-b485-86465689f61b",
+      "MDC_LED_Keychain"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
