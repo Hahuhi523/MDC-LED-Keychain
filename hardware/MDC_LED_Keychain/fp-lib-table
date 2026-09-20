@@ -1,4 +1,5 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "LOGO_MDC") (type "KiCad") (uri "D:/DỰ ÁN MÓC KHÓA/LOGO/LOGO_MDC.pretty") (options "") (descr ""))
+	(lib (name "easyeda2kicad") (type "KiCad") (uri "C:/Users/DuongDuong/Documents/Kicad/easyeda2kicad/easyeda2kicad.pretty") (options "") (descr ""))
 )
