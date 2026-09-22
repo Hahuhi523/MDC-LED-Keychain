@@ -1,0 +1,1250 @@
+** Drc report for MDC_LED_Keychain.kicad_pcb **
+** Created on 2026-09-20T23:45:38 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 341 DRC violations **
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.7401 mm, 38.2949 mm): Polygon of G*** on B.Mask
+    @(31.6996 mm, 31.3004 mm): Track [Net-(D13-A)] on B.Cu, length 7.6455 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.6000 mm, 31.1750 mm): Pad 2 [Net-(D1-A)] of D1 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 37.4500 mm): Pad 2 [Net-(D3-A)] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(41.2750 mm, 43.5750 mm): Track [Net-(D8-A)] on B.Cu, length 5.3033 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.1116 mm, 31.1959 mm): Pad 2 [Net-(D12-A)] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.6000 mm, 31.1750 mm): Pad 2 [Net-(D1-A)] of D1 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 37.4500 mm): Pad 2 [Net-(D3-A)] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(41.2750 mm, 43.5750 mm): Track [Net-(D8-A)] on B.Cu, length 5.3033 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.1116 mm, 31.1959 mm): Pad 2 [Net-(D12-A)] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 37.4500 mm): Pad 2 [Net-(D3-A)] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(41.2750 mm, 43.5750 mm): Track [Net-(D8-A)] on B.Cu, length 5.3033 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.1116 mm, 31.1959 mm): Pad 2 [Net-(D12-A)] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 37.4500 mm): Pad 1 [GND] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.6750 mm, 33.2500 mm): Pad 1 [GND] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.3500 mm, 33.8250 mm): Pad 1 [GND] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.5750 mm, 46.7500 mm): Pad 1 [GND] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(41.2750 mm, 43.5750 mm): Track [Net-(D8-A)] on B.Cu, length 5.3033 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.1116 mm, 31.1959 mm): Pad 2 [Net-(D12-A)] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 37.4500 mm): Pad 1 [GND] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.6750 mm, 33.2500 mm): Pad 1 [GND] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.3500 mm, 33.8250 mm): Pad 1 [GND] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.5750 mm, 46.7500 mm): Pad 1 [GND] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.7401 mm, 38.2949 mm): Polygon of G*** on B.Mask
+    @(31.6996 mm, 31.3004 mm): Track [Net-(D13-A)] on B.Cu, length 7.6455 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.7401 mm, 38.2949 mm): Polygon of G*** on B.Mask
+    @(31.6996 mm, 38.9459 mm): Pad 2 [Net-(D13-A)] of D13 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.1116 mm, 31.1959 mm): Pad 2 [Net-(D12-A)] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 37.4500 mm): Pad 1 [GND] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.6750 mm, 33.2500 mm): Pad 1 [GND] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.3500 mm, 33.8250 mm): Pad 1 [GND] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.5750 mm, 46.7500 mm): Pad 1 [GND] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 37.4500 mm): Pad 1 [GND] of D3 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.6750 mm, 33.2500 mm): Pad 1 [GND] of D12 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.3500 mm, 33.8250 mm): Pad 1 [GND] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.5750 mm, 46.7500 mm): Pad 1 [GND] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7866 mm, 31.7709 mm): Pad 2 [Net-(D11-A)] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.3500 mm, 33.8250 mm): Pad 1 [GND] of D11 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(33.5750 mm, 46.7500 mm): Pad 1 [GND] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 48.5500 mm): Track [Net-(D5-A)] on B.Cu, length 1.4750 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.1545 mm, 48.7081 mm): Pad 2 [Net-(D6-A)] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(37.5250 mm, 47.3250 mm): Pad 2 [Net-(D8-A)] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(29.9750 mm, 46.7750 mm): Pad 1 [GND] of D6 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.2500 mm, 47.0750 mm): Pad 2 [Net-(D5-A)] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(36.7045 mm, 45.3919 mm): Pad 1 [GND] of D8 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0705 mm, 45.1419 mm): Pad 1 [GND] of D5 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(23.8250 mm, 41.6000 mm): Pad 2 [Net-(D4-A)] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(34.3955 mm, 48.6831 mm): Pad 2 [Net-(D7-A)] of D7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(25.9250 mm, 41.6000 mm): Pad 1 [GND] of D4 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(26.6000 mm, 31.7250 mm): Pad 2 [Net-(D2-A)] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(27.0366 mm, 33.7791 mm): Pad 1 [GND] of D2 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.2743 mm, 31.2898 mm): Polygon of G*** on B.Mask
+    @(110.0000 mm, 53.5000 mm): Zone [GND] on B.Cu, priority 0
+[lib_footprint_issues]: Footprint 'LOGO_in_muc' not found in library 'LOGO_MDC'
+    Local override; warning
+    @(31.6943 mm, 40.4124 mm): Footprint G***
+[lib_footprint_issues]: Footprint 'LOGO_LED' not found in library 'LOGO_MDC'
+    Local override; warning
+    @(30.5000 mm, 40.0000 mm): Footprint G***
+[lib_footprint_issues]: Footprint 'LOGO_LED' not found in library 'LOGO_MDC'
+    Local override; warning
+    @(30.5000 mm, 40.0000 mm): Footprint G***
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.0750 mm, 37.9500 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.6750 mm, 37.5500 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.5750 mm, 37.4500 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.6750 mm, 37.3500 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.0750 mm, 37.9500 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.3150 mm, 36.4300 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.8650 mm, 38.4600 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.5350 mm, 36.4100 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(23.0350 mm, 38.4600 mm): Segment of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.8750 mm, 38.0800 mm): Circle of D3 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.4100 mm, 33.3112 mm): Circle of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(28.4478 mm, 30.6123 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.7649 mm, 31.6533 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.2441 mm, 34.3586 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9075 mm, 32.4204 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.3708 mm, 32.5016 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.8745 mm, 31.9856 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.7559 mm, 31.9086 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.6789 mm, 32.0272 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.3708 mm, 32.5016 mm): Segment of D1 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.1996 mm, 40.1959 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.5996 mm, 39.7959 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.6996 mm, 39.6959 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.7996 mm, 39.7959 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.1996 mm, 40.1959 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(32.7196 mm, 40.4359 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(32.7396 mm, 39.6559 mm): Segment of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.0696 mm, 40.9959 mm): Circle of D13 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.3627 mm, 32.3146 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.8371 mm, 32.0065 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.9557 mm, 31.9295 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.0327 mm, 32.0481 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.3627 mm, 32.3146 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.7995 mm, 32.8654 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(32.4916 mm, 33.9595 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.9813 mm, 32.1066 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.2879 mm, 30.2132 mm): Segment of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.0692 mm, 33.0701 mm): Circle of D12 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0377 mm, 32.8896 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.5121 mm, 32.5815 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.6307 mm, 32.5045 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.7077 mm, 32.6231 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0377 mm, 32.8896 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.4745 mm, 33.4404 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(35.1666 mm, 34.5345 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.6563 mm, 32.6816 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(35.9629 mm, 30.7882 mm): Segment of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(35.7442 mm, 33.6451 mm): Circle of D11 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.4250 mm, 36.9000 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.8250 mm, 37.3000 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9250 mm, 37.4000 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.8250 mm, 37.5000 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.4250 mm, 36.9000 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.1850 mm, 38.4200 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.6350 mm, 36.3900 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9650 mm, 38.4400 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(40.4650 mm, 36.3900 mm): Segment of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.6250 mm, 36.7700 mm): Circle of D10 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.4500 mm, 40.9750 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.8500 mm, 41.3750 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9500 mm, 41.4750 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.8500 mm, 41.5750 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.4500 mm, 40.9750 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.2100 mm, 42.4950 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.6600 mm, 40.4650 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.9900 mm, 42.5150 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(40.4900 mm, 40.4650 mm): Segment of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.6500 mm, 40.8450 mm): Circle of D9 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.4968 mm, 45.9790 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.2849 mm, 46.5035 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.2320 mm, 46.6346 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.1008 mm, 46.5816 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.4968 mm, 45.9790 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0039 mm, 46.3520 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.2669 mm, 44.1320 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.2903 mm, 47.0778 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.7634 mm, 47.6576 mm): Segment of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.3039 mm, 45.1918 mm): Circle of D8 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.3674 mm, 47.3371 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.1555 mm, 47.8616 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.1025 mm, 47.9927 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.9714 mm, 47.9397 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.3674 mm, 47.3371 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(32.8744 mm, 47.7101 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.1374 mm, 45.4901 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.1608 mm, 48.4359 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(35.6339 mm, 49.0156 mm): Segment of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(34.1745 mm, 46.5499 mm): Circle of D7 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.1031 mm, 47.7528 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.5786 mm, 47.9647 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.4475 mm, 48.0177 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.3945 mm, 47.8866 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.1031 mm, 47.7528 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(28.7977 mm, 46.9380 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.2720 mm, 46.3044 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(28.4746 mm, 47.6481 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(29.7755 mm, 49.8299 mm): Segment of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.5354 mm, 47.0672 mm): Circle of D6 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.1987 mm, 46.1197 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.6742 mm, 46.3316 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.5430 mm, 46.3846 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.4901 mm, 46.2535 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.1987 mm, 46.1197 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.8933 mm, 45.3049 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(28.3675 mm, 44.6713 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.5701 mm, 46.0151 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.8710 mm, 48.1968 mm): Segment of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.6309 mm, 45.4341 mm): Circle of D5 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.0750 mm, 42.1000 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.6750 mm, 41.7000 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.5750 mm, 41.6000 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.6750 mm, 41.5000 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.0750 mm, 42.1000 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.3150 mm, 40.5800 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.8650 mm, 42.6100 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.5350 mm, 40.5600 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(23.0350 mm, 42.6100 mm): Segment of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.8750 mm, 42.2300 mm): Circle of D4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.3708 mm, 33.0516 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.6789 mm, 32.5772 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.7559 mm, 32.4586 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.8745 mm, 32.5356 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.3708 mm, 33.0516 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.9075 mm, 32.9704 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.2441 mm, 34.9086 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.7649 mm, 32.2033 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.4478 mm, 31.1623 mm): Segment of D2 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.4100 mm, 33.8612 mm): Circle of D2 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0500 mm)
+    Rule: board setup constraints silk; warning
+    @(58.4500 mm, 32.9000 mm): Circle of B1 on B.Silkscreen
+    @(58.3100 mm, 33.1406 mm): Segment of C2 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(29.3708 mm, 32.5016 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0658 mm)
+    Rule: board setup constraints silk; warning
+    @(29.3708 mm, 32.5016 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(29.9828 mm, 29.8975 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(30.4572 mm, 30.2056 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0870 mm)
+    Rule: board setup constraints silk; warning
+    @(29.6789 mm, 32.0272 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(30.7649 mm, 31.6533 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(29.8745 mm, 31.9856 mm): Segment of D1 on B.Silkscreen
+    @(29.9807 mm, 31.3913 mm): Reference field of D12
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
