@@ -484,146 +484,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MCU_WCH_RiscV:CH32V003FxPx"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1334,6 +1194,160 @@
 					)
 				)
 				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "easyeda2kicad:CQ03WAF1001T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CQ03WAF1001T5E"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:R0603"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CQ03WAF1001T5E"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2765616"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Resistors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CQ03WAF1001T5E_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -2248,24 +2262,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 0 10.16 0)
+			(property "Reference" "Q1"
+				(at 7.62 -1.2701 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "SI2301_C49438126"
-				(at 0 -10.16 0)
+				(at 7.62 1.2699 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
@@ -2467,7 +2483,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "G"
@@ -2485,7 +2501,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "S"
@@ -2503,7 +2519,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "D"
@@ -2925,46 +2941,34 @@
 		(uuid "018a49a3-02a5-4d95-8ff4-4f34e251119a")
 	)
 	(junction
-		(at 148.59 73.66)
+		(at 54.61 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0f7e8c86-895b-4ee3-a08e-3105ef0d2304")
+		(uuid "1fe0c1c4-f848-429b-aa2b-8bd1017998e8")
 	)
 	(junction
-		(at 201.93 62.23)
+		(at 177.8 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "226e71b4-9d68-4bb2-a64b-40e9d86efc80")
+		(uuid "34235a30-ed0a-4703-9874-449dee971728")
 	)
 	(junction
-		(at 201.93 52.07)
+		(at 212.09 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "37ddead0-d9af-45bd-90d3-bbcc10ece04c")
 	)
 	(junction
-		(at 175.26 73.66)
+		(at 49.53 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "562cc553-68da-4c66-ba9a-f64b15f21c61")
+		(uuid "40c4e9cf-aa56-479e-a5e9-9be1ca06f068")
 	)
 	(junction
-		(at 201.93 73.66)
+		(at 212.09 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "817399a3-bf7f-4890-890a-e161fef3629d")
-	)
-	(junction
-		(at 57.15 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8dfb822b-81c2-4ca2-aaef-a6d972d00342")
-	)
-	(junction
-		(at 175.26 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9768fe2-2bf0-40c0-ac76-8a163b30e21b")
+		(uuid "6d67966f-5473-47d1-92fb-ead243d59b95")
 	)
 	(junction
 		(at 35.56 25.4)
@@ -2973,7 +2977,7 @@
 		(uuid "c1e559ad-d586-4002-95a8-b80b473517cb")
 	)
 	(junction
-		(at 148.59 52.07)
+		(at 151.13 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb5f6253-3e3b-48a5-bd18-dc2c11927180")
@@ -2985,38 +2989,42 @@
 		(uuid "cc0668c0-a1e7-47fc-a9a4-a9dc872870ba")
 	)
 	(junction
-		(at 57.15 29.21)
+		(at 151.13 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d022ad61-1174-480f-99ef-67e3f240ecfd")
+		(uuid "ceee6349-481d-4486-861b-5161b7dcc931")
 	)
 	(junction
-		(at 175.26 52.07)
+		(at 177.8 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dcd3b52e-7f80-4a01-8060-f2145b754e70")
 	)
 	(junction
-		(at 148.59 62.23)
+		(at 151.13 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd3cbc86-0dec-4674-b5c5-4985af865aa9")
 	)
 	(junction
-		(at 175.26 62.23)
+		(at 54.61 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e16f8c0f-8dec-490f-a20c-7ddf34820b70")
+		(uuid "e5c61f30-efad-4d41-a236-ae433b65e0e8")
 	)
 	(junction
-		(at 148.59 86.36)
+		(at 49.53 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f6f75392-8504-4b09-9c72-769c8b94ea22")
+		(uuid "f9e4f759-b7de-4b2d-ab96-eb0471a6bf9b")
 	)
 	(no_connect
 		(at 44.45 57.15)
 		(uuid "407a4a82-80bf-4a90-9cb3-7e3e26b5005e")
+	)
+	(no_connect
+		(at 109.22 57.15)
+		(uuid "558e7819-8e85-425c-82b2-7c973c50ce2d")
 	)
 	(no_connect
 		(at 109.22 64.77)
@@ -3035,6 +3043,18 @@
 		(uuid "a333960a-319e-4701-a084-ab6f44b523f0")
 	)
 	(no_connect
+		(at 109.22 54.61)
+		(uuid "a5a7e9b3-af92-4a52-9d10-df6b74733991")
+	)
+	(no_connect
+		(at 88.9 41.91)
+		(uuid "ce72c2c1-3eab-43e0-a7e6-9ee8cdacc5cd")
+	)
+	(no_connect
+		(at 109.22 41.91)
+		(uuid "d21bb8cb-7b12-46a5-9e3a-1aa0ec17e5ad")
+	)
+	(no_connect
 		(at 59.69 52.07)
 		(uuid "f1fb090b-744f-4fbd-a6fe-148481663b13")
 	)
@@ -3050,7 +3070,27 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 73.66) (xy 175.26 85.09)
+			(xy 212.09 66.04) (xy 212.09 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01de79bc-770d-41e1-a101-d0ec49263373")
+	)
+	(wire
+		(pts
+			(xy 88.9 59.69) (xy 80.01 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0216a45b-f9a8-4d81-95ff-406431dda884")
+	)
+	(wire
+		(pts
+			(xy 177.8 62.23) (xy 177.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3060,7 +3100,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 73.66) (xy 148.59 86.36)
+			(xy 151.13 62.23) (xy 151.13 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3070,17 +3110,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 59.69) (xy 77.47 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "085f3a84-bfb1-434c-a35e-3fbb056c57dd")
-	)
-	(wire
-		(pts
-			(xy 172.72 62.23) (xy 175.26 62.23)
+			(xy 175.26 62.23) (xy 177.8 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3090,37 +3120,27 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 25.4) (xy 121.92 25.4)
+			(xy 119.38 49.53) (xy 119.38 17.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a5c9ab9-32f0-408b-8cde-a076c2c25c9f")
+		(uuid "09f270cd-7886-4341-b0b5-de40c443586f")
 	)
 	(wire
 		(pts
-			(xy 78.74 57.15) (xy 78.74 21.59)
+			(xy 49.53 21.59) (xy 54.61 21.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0c28a879-a576-4755-87b8-002042e1e4e3")
+		(uuid "0f0047cd-484e-4f2e-aadd-228367437222")
 	)
 	(wire
 		(pts
-			(xy 109.22 46.99) (xy 115.57 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d955d18-bb96-4688-b41f-12e6c6192299")
-	)
-	(wire
-		(pts
-			(xy 143.51 86.36) (xy 148.59 86.36)
+			(xy 146.05 72.39) (xy 151.13 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3130,47 +3150,17 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 22.86) (xy 153.67 52.07)
+			(xy 118.11 19.05) (xy 187.96 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f6b7502-6cd0-4a48-aa66-cd6423a611f2")
+		(uuid "11f248a4-8c64-4da6-98d4-7a508b758d1e")
 	)
 	(wire
 		(pts
-			(xy 114.3 49.53) (xy 114.3 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10133d49-ae36-493b-a670-d50d09a579fc")
-	)
-	(wire
-		(pts
-			(xy 109.22 52.07) (xy 113.03 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12d5a4dc-a53d-4695-b243-89f80d0fa33f")
-	)
-	(wire
-		(pts
-			(xy 180.34 52.07) (xy 184.15 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "187c9d95-bc37-4fab-9af3-af6d8db48868")
-	)
-	(wire
-		(pts
-			(xy 148.59 86.36) (xy 148.59 91.44)
+			(xy 151.13 72.39) (xy 151.13 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3180,57 +3170,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 24.13) (xy 152.4 24.13)
+			(xy 85.09 49.53) (xy 85.09 25.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1e6f4ce5-7150-4cf5-a86f-1aac0098aa6f")
+		(uuid "18c7a666-8967-4796-b103-4014c6a757a7")
 	)
 	(wire
 		(pts
-			(xy 119.38 57.15) (xy 119.38 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f2accac-f9ae-4de0-b9b7-fef72995d043")
-	)
-	(wire
-		(pts
-			(xy 181.61 62.23) (xy 184.15 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "256fb54d-53c2-41d5-a191-a76455c0954a")
-	)
-	(wire
-		(pts
-			(xy 121.92 73.66) (xy 130.81 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26b1cb03-8e8d-4553-b934-3471890b76f4")
-	)
-	(wire
-		(pts
-			(xy 78.74 21.59) (xy 154.94 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28ac6e4a-ea9d-493b-bd3e-c04b766f191b")
-	)
-	(wire
-		(pts
-			(xy 146.05 52.07) (xy 148.59 52.07)
+			(xy 148.59 52.07) (xy 151.13 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3240,23 +3190,13 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 52.07) (xy 130.81 52.07)
+			(xy 186.69 17.78) (xy 186.69 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2fbd286c-a096-480d-98a5-ab15add0b7b9")
-	)
-	(wire
-		(pts
-			(xy 151.13 26.67) (xy 151.13 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30fb8222-b1e0-435b-8311-d7e0d7b655dc")
+		(uuid "32667a84-0d54-4d56-aaea-8c2fa9243c92")
 	)
 	(wire
 		(pts
@@ -3280,26 +3220,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 73.66) (xy 175.26 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "345c084f-8e03-4296-b3a6-4894cb6be7fe")
-	)
-	(wire
-		(pts
-			(xy 88.9 49.53) (xy 82.55 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34925028-c9a6-4216-a611-cbf2e6686127")
-	)
-	(wire
-		(pts
 			(xy 113.03 86.36) (xy 113.03 59.69)
 		)
 		(stroke
@@ -3310,17 +3230,17 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 41.91) (xy 184.15 41.91)
+			(xy 81.28 21.59) (xy 152.4 21.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "36144eec-ba2c-412d-9ffa-48457a6a86ce")
+		(uuid "360fe6a0-84a8-49da-8a92-c9469578d11b")
 	)
 	(wire
 		(pts
-			(xy 175.26 52.07) (xy 175.26 62.23)
+			(xy 177.8 52.07) (xy 177.8 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3330,17 +3250,37 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 62.23) (xy 157.48 62.23)
+			(xy 189.23 41.91) (xy 191.77 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3c93fda9-c963-4b1b-899c-f2928f6b8af4")
+		(uuid "3adda153-f108-4bda-b21e-981df12b7269")
 	)
 	(wire
 		(pts
-			(xy 201.93 41.91) (xy 201.93 52.07)
+			(xy 88.9 46.99) (xy 86.36 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c52e757-38a7-4634-b8e4-0f5ade8556da")
+	)
+	(wire
+		(pts
+			(xy 86.36 46.99) (xy 86.36 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2308cc-c2fd-414e-8764-e897d7058774")
+	)
+	(wire
+		(pts
+			(xy 212.09 41.91) (xy 212.09 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3350,63 +3290,63 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 73.66) (xy 148.59 73.66)
+			(xy 86.36 26.67) (xy 127 26.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "41d921dd-6969-4a8a-8804-582215f0ae0a")
+		(uuid "3f51bbe2-cc36-4df3-a934-789930c745e1")
 	)
 	(wire
 		(pts
-			(xy 121.92 25.4) (xy 121.92 73.66)
+			(xy 187.96 52.07) (xy 191.77 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "42c9d2fd-3955-41e1-ae6c-b1a8845751fa")
+		(uuid "40214c64-c968-49e3-98b1-ddd95ac26d3f")
 	)
 	(wire
 		(pts
-			(xy 116.84 30.48) (xy 179.07 30.48)
+			(xy 80.01 59.69) (xy 80.01 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4796cae0-8a9d-4dcd-a0e5-49911643fe76")
+		(uuid "4229c86b-c4b3-45fb-8ec8-3b7d822ac319")
 	)
 	(wire
 		(pts
-			(xy 88.9 44.45) (xy 85.09 44.45)
+			(xy 128.27 27.94) (xy 128.27 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "49bf45d7-57df-417b-b559-ed29743b15b7")
+		(uuid "4788e16b-92f3-4baa-9be2-41404d6e9151")
 	)
 	(wire
 		(pts
-			(xy 148.59 52.07) (xy 148.59 62.23)
+			(xy 109.22 46.99) (xy 118.11 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49b59dd7-e9fe-4b9e-96af-4d9aefa6cc55")
+	)
+	(wire
+		(pts
+			(xy 151.13 52.07) (xy 151.13 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4a1b218a-f541-4cb3-a5f2-fc484a3a82a9")
-	)
-	(wire
-		(pts
-			(xy 172.72 85.09) (xy 175.26 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b3c28af-46ff-452b-8615-f092c76a5f18")
 	)
 	(wire
 		(pts
@@ -3420,87 +3360,27 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 34.29) (xy 181.61 62.23)
+			(xy 81.28 57.15) (xy 81.28 21.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4e7f753a-91be-462b-b875-0ce6ba1930c0")
+		(uuid "528564d5-5b18-49ac-8ecc-0c11d3c8edc0")
 	)
 	(wire
 		(pts
-			(xy 115.57 46.99) (xy 115.57 31.75)
+			(xy 125.73 25.4) (xy 125.73 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4fcf6edc-6517-4393-8ba2-7caeb3c22f02")
+		(uuid "532d7e01-e981-455c-b70c-5067e85f0a82")
 	)
 	(wire
 		(pts
-			(xy 152.4 41.91) (xy 157.48 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5002569a-dd5e-4e15-82ef-0ee01e36d975")
-	)
-	(wire
-		(pts
-			(xy 156.21 73.66) (xy 157.48 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50c01252-cbdc-48cc-afab-52510fc9b451")
-	)
-	(wire
-		(pts
-			(xy 116.84 41.91) (xy 116.84 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52521468-c8d4-4213-bf0b-0c1743d9e5f6")
-	)
-	(wire
-		(pts
-			(xy 119.38 86.36) (xy 133.35 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5299bd2a-a953-4479-a06b-15319a4a687d")
-	)
-	(wire
-		(pts
-			(xy 152.4 24.13) (xy 152.4 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "543cb534-ea5a-48c7-961d-39dff8fd951d")
-	)
-	(bus
-		(pts
-			(xy 207.01 100.33) (xy 207.01 12.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "552f101a-aea4-4f76-b2c0-cd9db4b4ae75")
-	)
-	(wire
-		(pts
-			(xy 172.72 41.91) (xy 175.26 41.91)
+			(xy 175.26 41.91) (xy 177.8 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3510,123 +3390,83 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 46.99) (xy 83.82 46.99)
+			(xy 88.9 44.45) (xy 87.63 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5c492f32-8c02-47c8-b2ad-a681b7fc7f1a")
+		(uuid "5c5b114b-0854-48f7-b1f0-4cc1415bafa6")
 	)
 	(wire
 		(pts
-			(xy 182.88 17.78) (xy 182.88 73.66)
+			(xy 49.53 29.21) (xy 54.61 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "632b49ea-2b32-447a-a688-e077d42ad579")
+		(uuid "66d67bec-7614-481c-a53c-8966f14eff8e")
 	)
 	(wire
 		(pts
-			(xy 156.21 20.32) (xy 156.21 73.66)
+			(xy 88.9 57.15) (xy 81.28 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "664ad35b-4dbd-4db7-85ff-234f22b6e7a2")
+		(uuid "66f7153d-fddf-432c-ab3b-d9056a2182a2")
 	)
 	(wire
 		(pts
-			(xy 182.88 73.66) (xy 184.15 73.66)
+			(xy 83.82 52.07) (xy 83.82 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "68a08a6a-7290-44e3-bd80-7c5b708eb7fc")
+		(uuid "7666bba8-eea8-4dee-828c-4bd462ac1bdb")
 	)
 	(wire
 		(pts
-			(xy 85.09 44.45) (xy 85.09 27.94)
+			(xy 189.23 20.32) (xy 189.23 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "707a3740-06ed-4770-9ab5-d598a0274433")
+		(uuid "784a0cc8-65e9-4266-9384-1bf21232b08b")
 	)
 	(wire
 		(pts
-			(xy 109.22 54.61) (xy 127 54.61)
+			(xy 128.27 41.91) (xy 130.81 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70d7fd68-ce7c-4e52-b9ab-98b7f6fbd38c")
+		(uuid "7a8b0d10-2d46-4148-8ca5-6eb3e3340660")
 	)
 	(wire
 		(pts
-			(xy 120.65 26.67) (xy 120.65 62.23)
+			(xy 127 52.07) (xy 130.81 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7351e4d6-daf7-4922-bc28-633b0370e588")
+		(uuid "7b8a9a35-e33a-491f-b414-13e475438a6b")
 	)
 	(wire
 		(pts
-			(xy 81.28 52.07) (xy 81.28 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cb86c07-27e4-4706-9605-dab6c6a6cae7")
-	)
-	(wire
-		(pts
-			(xy 88.9 57.15) (xy 78.74 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d17aea8-8ccf-4851-89df-9ec892a79f60")
-	)
-	(wire
-		(pts
-			(xy 118.11 41.91) (xy 130.81 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f06f880-1bcd-4ab7-a5d8-087ab9d83c04")
-	)
-	(wire
-		(pts
-			(xy 146.05 41.91) (xy 148.59 41.91)
+			(xy 148.59 41.91) (xy 151.13 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "80af77bc-f56e-4dc0-8507-e2fd24b589dd")
-	)
-	(wire
-		(pts
-			(xy 83.82 26.67) (xy 120.65 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81fe0526-8eac-436a-81d9-8c5d2beae09b")
 	)
 	(wire
 		(pts
@@ -3650,33 +3490,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 41.91) (xy 86.36 41.91)
+			(xy 115.57 52.07) (xy 115.57 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "885cfe64-0b60-4718-92c5-8298f22da9b2")
-	)
-	(wire
-		(pts
-			(xy 201.93 73.66) (xy 201.93 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b8b58c9-5d5f-47a1-a4d3-a9e0cc44a9c5")
-	)
-	(wire
-		(pts
-			(xy 148.59 62.23) (xy 148.59 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e71d23f-4c02-428f-bab2-f9fd70f4790d")
+		(uuid "876b76da-7b65-4636-ad2f-5e45d664014d")
 	)
 	(wire
 		(pts
@@ -3690,33 +3510,13 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 29.21) (xy 118.11 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ff4dd58-a53c-45b9-ac6f-74359589a9f4")
-	)
-	(wire
-		(pts
-			(xy 172.72 52.07) (xy 175.26 52.07)
+			(xy 175.26 52.07) (xy 177.8 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "94a41730-e0af-496c-ab65-0ebe8ea2fcf7")
-	)
-	(wire
-		(pts
-			(xy 85.09 27.94) (xy 119.38 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96595126-643c-491f-8dad-4ad5bdcadfe5")
 	)
 	(bus
 		(pts
@@ -3730,7 +3530,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 29.21) (xy 57.15 29.21)
+			(xy 44.45 29.21) (xy 49.53 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3750,13 +3550,13 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 41.91) (xy 116.84 41.91)
+			(xy 127 26.67) (xy 127 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3172c7a-a436-4a37-8fb9-0960caf4196f")
+		(uuid "a1c84a89-49de-4a51-ba2d-58d6077c2216")
 	)
 	(wire
 		(pts
@@ -3770,13 +3570,23 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 41.91) (xy 175.26 52.07)
+			(xy 177.8 41.91) (xy 177.8 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a5d2ed27-a312-4bdd-a242-ea2208becb6c")
+	)
+	(wire
+		(pts
+			(xy 154.94 41.91) (xy 157.48 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a65aacc2-9812-42b0-9b8f-641cf422c54d")
 	)
 	(bus
 		(pts
@@ -3787,26 +3597,6 @@
 			(type default)
 		)
 		(uuid "a7ce869c-987a-4902-84ba-90eb60591a0a")
-	)
-	(wire
-		(pts
-			(xy 86.36 29.21) (xy 118.11 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aaba0312-1152-4ef2-885b-b1ed30b6aa5c")
-	)
-	(wire
-		(pts
-			(xy 80.01 22.86) (xy 153.67 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab194fa0-3bf6-4e35-a615-5722faa52530")
 	)
 	(bus
 		(pts
@@ -3820,26 +3610,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 54.61) (xy 127 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad43f86c-c94d-412c-9f2f-cfba5fd2dd7f")
-	)
-	(wire
-		(pts
-			(xy 109.22 49.53) (xy 114.3 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aead05ea-3619-4283-bac2-5ad2b6eb0187")
-	)
-	(wire
-		(pts
 			(xy 113.03 59.69) (xy 109.22 59.69)
 		)
 		(stroke
@@ -3850,43 +3620,33 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 46.99) (xy 83.82 26.67)
+			(xy 88.9 49.53) (xy 85.09 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b038355a-8b2f-47be-aeb1-1a0c1a1a42eb")
+		(uuid "b03e9923-ec3a-4d1e-8aca-7f1fd8f0c75e")
 	)
 	(wire
 		(pts
-			(xy 88.9 59.69) (xy 77.47 59.69)
+			(xy 88.9 54.61) (xy 82.55 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4f9ea89-7f9c-4111-a7ac-aee974d004ae")
+		(uuid "b35f4bd9-8890-40ea-862f-d2873cd4ad84")
 	)
 	(wire
 		(pts
-			(xy 120.65 62.23) (xy 130.81 62.23)
+			(xy 118.11 46.99) (xy 118.11 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b59cf88c-2448-4ff5-98eb-495c675b0b8b")
-	)
-	(wire
-		(pts
-			(xy 114.3 34.29) (xy 181.61 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b71c4e70-5371-40b5-910f-2af109b14bb9")
+		(uuid "b3e37011-df50-4756-b69c-3136fed13c32")
 	)
 	(wire
 		(pts
@@ -3900,23 +3660,33 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 85.09) (xy 175.26 87.63)
+			(xy 115.57 72.39) (xy 135.89 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b7f6d40c-6edd-4c13-82dc-ab168802c387")
+		(uuid "b8486cb6-50b4-4006-b2e6-e41841b0122b")
 	)
 	(wire
 		(pts
-			(xy 199.39 41.91) (xy 201.93 41.91)
+			(xy 209.55 41.91) (xy 212.09 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bc505313-acad-4731-933d-487ac8baa3d6")
+	)
+	(wire
+		(pts
+			(xy 54.61 29.21) (xy 57.15 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdb6f57d-69e4-47ed-84fe-3aa99de416cc")
 	)
 	(wire
 		(pts
@@ -3930,27 +3700,67 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 52.07) (xy 81.28 52.07)
+			(xy 187.96 19.05) (xy 187.96 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c3918138-8fce-48d0-b4f7-d1fdefa9e6b1")
+		(uuid "bee1936c-30cc-449d-8db5-7c4424860583")
 	)
 	(wire
 		(pts
-			(xy 77.47 20.32) (xy 156.21 20.32)
+			(xy 152.4 21.59) (xy 152.4 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c3f61637-f856-41e6-a940-de85ecc964a0")
+		(uuid "bf98273c-485c-4a0b-8448-00fe7e80c73a")
 	)
 	(wire
 		(pts
-			(xy 148.59 41.91) (xy 148.59 52.07)
+			(xy 87.63 27.94) (xy 128.27 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c10e064d-952c-47d0-9fe2-0216318fbc2a")
+	)
+	(wire
+		(pts
+			(xy 54.61 21.59) (xy 57.15 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c26745b5-fb64-4c51-80b9-63dc8e25b5a0")
+	)
+	(wire
+		(pts
+			(xy 119.38 17.78) (xy 186.69 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3fcb3df-e12c-4019-8ddf-d460a435e7a5")
+	)
+	(wire
+		(pts
+			(xy 186.69 62.23) (xy 191.77 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4c6f88d-5ccb-40ce-b14b-efcdacae9428")
+	)
+	(wire
+		(pts
+			(xy 151.13 41.91) (xy 151.13 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3960,33 +3770,53 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 52.07) (xy 157.48 52.07)
+			(xy 88.9 52.07) (xy 83.82 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8734f03-e70f-49be-b227-6d7e5f594513")
+		(uuid "c6a5e791-7b0d-48d2-95ae-bfd9dd011176")
 	)
 	(wire
 		(pts
-			(xy 199.39 73.66) (xy 201.93 73.66)
+			(xy 153.67 22.86) (xy 153.67 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c97fbb50-7697-45e9-b227-e903129f2f8e")
+		(uuid "c8e53a02-61ec-41ba-a309-cee589d770f2")
 	)
 	(wire
 		(pts
-			(xy 119.38 27.94) (xy 119.38 52.07)
+			(xy 87.63 44.45) (xy 87.63 27.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb966284-5cfc-4da6-99bf-e00fb3312211")
+		(uuid "c9faaec3-825d-446e-86d1-cbd670d55c3c")
+	)
+	(wire
+		(pts
+			(xy 154.94 24.13) (xy 154.94 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb5ba826-94c1-4573-b535-73a085d65321")
+	)
+	(wire
+		(pts
+			(xy 83.82 24.13) (xy 154.94 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0232ab3-37f1-4d27-9a27-bba349e545fb")
 	)
 	(wire
 		(pts
@@ -4000,43 +3830,13 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 21.59) (xy 154.94 62.23)
+			(xy 80.01 20.32) (xy 189.23 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d0b5a2b3-3e1c-4953-8158-f53987bc7e63")
-	)
-	(wire
-		(pts
-			(xy 113.03 52.07) (xy 113.03 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d21e87f0-f329-442e-b9b6-e4579cfd9955")
-	)
-	(wire
-		(pts
-			(xy 109.22 57.15) (xy 119.38 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d46a5c05-ca31-481b-87a0-7ac98bcbc4d6")
-	)
-	(wire
-		(pts
-			(xy 86.36 41.91) (xy 86.36 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4f8523b-976d-458e-8b96-44f7379926ab")
+		(uuid "d06f950d-0993-4902-af35-c417f9e805cc")
 	)
 	(bus
 		(pts
@@ -4050,27 +3850,17 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 62.23) (xy 175.26 73.66)
+			(xy 109.22 52.07) (xy 115.57 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d5dc6c8f-1f17-4f83-95a2-5c86b8c7998f")
+		(uuid "d86a07a7-ea1d-4c73-9f68-c633cdb56680")
 	)
 	(wire
 		(pts
-			(xy 179.07 30.48) (xy 179.07 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d860762d-a317-4b9e-9ec3-971657c9a422")
-	)
-	(wire
-		(pts
-			(xy 199.39 52.07) (xy 201.93 52.07)
+			(xy 209.55 52.07) (xy 212.09 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4090,7 +3880,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 52.07) (xy 201.93 62.23)
+			(xy 212.09 52.07) (xy 212.09 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4100,7 +3890,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 62.23) (xy 148.59 62.23)
+			(xy 148.59 62.23) (xy 151.13 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4110,33 +3900,33 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 31.75) (xy 180.34 52.07)
+			(xy 85.09 25.4) (xy 125.73 25.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df465012-9311-4934-a5c3-716370214cb5")
+		(uuid "df473608-1116-485a-8b11-44f13af3eae1")
 	)
 	(wire
 		(pts
-			(xy 82.55 49.53) (xy 82.55 25.4)
+			(xy 82.55 54.61) (xy 82.55 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e6865a72-caba-40d7-88d7-7dd2991dbdc3")
+		(uuid "e0d70f93-a5bf-40d5-884c-95c4c9d8d479")
 	)
 	(wire
 		(pts
-			(xy 115.57 31.75) (xy 180.34 31.75)
+			(xy 109.22 49.53) (xy 119.38 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e6b1fe1f-31f6-4263-83dd-6d22d71d6d5c")
+		(uuid "e146f683-8e12-4ae7-94aa-f8d1e0fdf52e")
 	)
 	(wire
 		(pts
@@ -4147,16 +3937,6 @@
 			(type default)
 		)
 		(uuid "e77d7518-ecc5-434a-8562-c43f53c57b97")
-	)
-	(wire
-		(pts
-			(xy 127 26.67) (xy 151.13 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e84da1f1-557a-465f-bda8-42b8fdea7cfb")
 	)
 	(bus
 		(pts
@@ -4170,7 +3950,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 62.23) (xy 201.93 62.23)
+			(xy 209.55 62.23) (xy 212.09 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4180,27 +3960,37 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 54.61) (xy 80.01 54.61)
+			(xy 153.67 52.07) (xy 157.48 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed2f352b-8edc-4a61-8bb7-def5fccf63aa")
+		(uuid "eaa7b776-414a-42d3-8324-100a1cdea168")
 	)
 	(wire
 		(pts
-			(xy 80.01 54.61) (xy 80.01 22.86)
+			(xy 125.73 62.23) (xy 130.81 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eec86b37-affe-4786-b875-db3e3c37a7e1")
+		(uuid "edfa6b87-cccc-43b3-91d9-7eaecb4f0f80")
 	)
 	(wire
 		(pts
-			(xy 44.45 21.59) (xy 57.15 21.59)
+			(xy 82.55 22.86) (xy 153.67 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee90c744-586b-410a-b560-9a78faf72208")
+	)
+	(wire
+		(pts
+			(xy 44.45 21.59) (xy 49.53 21.59)
 		)
 		(stroke
 			(width 0)
@@ -4210,23 +4000,13 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 85.09) (xy 157.48 85.09)
+			(xy 152.4 62.23) (xy 157.48 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f6b9c1d6-953b-4f3b-9959-59fbda2040a9")
-	)
-	(wire
-		(pts
-			(xy 113.03 17.78) (xy 182.88 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f761f819-5460-4be2-a8ad-66317bfd7267")
+		(uuid "f7cd3ef4-b7a7-492c-8522-b92ccecac697")
 	)
 	(wire
 		(pts
@@ -4238,15 +4018,118 @@
 		)
 		(uuid "fab085b2-f670-43bd-a611-a18b76abe9c7")
 	)
-	(wire
-		(pts
-			(xy 201.93 62.23) (xy 201.93 73.66)
+	(symbol
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 162.56 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04168928-ac41-441c-b189-c55d9183c203")
+		(property "Reference" "R4"
+			(at 162.56 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 162.56 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(uuid "fbb9e9f0-5160-4725-92c5-3e021fe29c94")
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 162.56 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 162.56 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 162.56 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 162.56 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7109d6aa-e234-4b69-b7d7-503a035b350d")
+		)
+		(pin "1"
+			(uuid "d0ab50fa-e29b-4341-b783-56391712286d")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "easyeda2kicad:SI2301_C49438126")
@@ -4367,8 +4250,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 142.24 62.23 180)
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 162.56 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4377,9 +4260,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0c47facb-158c-49ce-842d-563ef2828ea3")
-		(property "Reference" "D3"
-			(at 143.8275 54.61 0)
+		(uuid "19a1927d-a2f9-49c2-87ac-dad95bd708db")
+		(property "Reference" "R5"
+			(at 162.56 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4388,8 +4271,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 143.8275 57.15 0)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 162.56 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4398,8 +4281,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 142.24 62.23 0)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 162.56 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4409,8 +4292,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 142.24 62.23 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,8 +4303,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 142.24 62.23 0)
+		(property "Description" ""
+			(at 162.56 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,8 +4314,30 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 62.23 0)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 162.56 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 162.56 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 162.56 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,106 +4348,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "bee899ad-0f3e-4147-aaea-11f44d853638")
+			(uuid "b81479cb-ceb4-413c-b933-29cae2bc6aaf")
 		)
 		(pin "1"
-			(uuid "6cbf1a3d-cced-42bb-a462-1972f5ee1c83")
+			(uuid "7948da9d-18f0-4dde-8a07-c5756be2c5a2")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 142.24 52.07 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "141ab90f-9329-4860-af3e-d800aaee7a7c")
-		(property "Reference" "D2"
-			(at 143.8275 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 143.8275 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 142.24 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 142.24 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e7d98f28-dae8-4480-aabd-7dd7d698e275")
-		)
-		(pin "1"
-			(uuid "dc9a61ae-e19c-41cd-b689-86f0552d640a")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D2")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -4627,86 +4441,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 161.29 85.09 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1b464a75-5640-4504-b592-e6be1cf4d3f7")
-		(property "Reference" "R13"
-			(at 161.29 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 161.29 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 161.29 86.868 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 161.29 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d2394a7-2640-4aa3-b849-d4d74fe51140")
-		)
-		(pin "2"
-			(uuid "3b9ae6c6-510a-400a-9fc3-19be5298b1c4")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
 		(at 44.45 52.07 0)
 		(unit 1)
@@ -4785,7 +4519,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 62.23 180)
+		(at 171.45 62.23 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4794,262 +4528,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "26044cdc-555d-468e-882e-b874ba19db1a")
-		(property "Reference" "D11"
-			(at 197.1675 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 197.1675 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 195.58 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 195.58 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 195.58 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "48cce56d-b656-4021-ad60-f5904664991f")
-		)
-		(pin "1"
-			(uuid "350ff760-82f0-4623-b6a4-c5c95dedd3bd")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 57.15 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2c51ae02-4f8d-47ab-898a-9fea05168170")
-		(property "Reference" "C2"
-			(at 60.96 24.1299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1µF"
-			(at 60.96 26.6699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 58.1152 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 57.15 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a97dd924-c1d0-4e48-a05c-6f5f27e98e0d")
-		)
-		(pin "1"
-			(uuid "f39c9610-719a-461f-8326-1f5463fed59a")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 134.62 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2dbf4c0d-9b87-4057-a934-12a2697fff81")
-		(property "Reference" "R2"
-			(at 134.62 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 134.62 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 134.62 53.848 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 134.62 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f25df3b7-e8cc-4748-b36d-c49c8450cbbb")
-		)
-		(pin "2"
-			(uuid "2d168eae-5b17-44fe-afca-e0c633f28361")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 168.91 52.07 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "304a8c07-43ca-4f94-b131-dedc1120723c")
+		(uuid "25cba10a-42c9-4e67-8bec-cd4363b6c353")
 		(property "Reference" "D6"
-			(at 170.4975 44.45 0)
+			(at 173.0375 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5058,8 +4539,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 170.4975 46.99 0)
+		(property "Value" "LED xanh"
+			(at 173.0375 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5068,8 +4549,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 168.91 52.07 0)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 171.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5080,7 +4561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 52.07 0)
+			(at 171.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5091,7 +4572,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 168.91 52.07 0)
+			(at 171.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5102,7 +4583,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 168.91 52.07 0)
+			(at 171.45 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 171.45 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 171.45 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5113,255 +4616,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "f8f9bbfb-95c0-428c-88c1-c61db66b5e25")
+			(uuid "6821843b-266b-4c0f-bb8f-026b1c0b6972")
 		)
 		(pin "1"
-			(uuid "50b0601f-2d80-4c8d-990b-e6c1b16a5443")
+			(uuid "dcdfe293-93d1-4cae-a9f2-382b9212b394")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
 					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 161.29 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3580950a-71ac-4283-8b4b-a9a2e8df9658")
-		(property "Reference" "R6"
-			(at 161.29 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 161.29 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 161.29 53.848 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 161.29 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2870a3f4-5c92-4a5d-9b2c-6c2b3e5137e8")
-		)
-		(pin "2"
-			(uuid "322eb24e-8250-41c1-a5eb-0a8d6588f5f9")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 134.62 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ea69257-e6bb-4cc6-9b86-2199c5711c29")
-		(property "Reference" "R4"
-			(at 134.62 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 134.62 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 134.62 75.438 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 134.62 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "419da815-776d-44b7-ae7b-bd158ae80c68")
-		)
-		(pin "2"
-			(uuid "64261364-1974-4368-8519-09fcb070f17a")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 134.62 62.23 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ebfcdf9-6a02-4a75-82d6-15149d6b8b99")
-		(property "Reference" "R3"
-			(at 134.62 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 134.62 58.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 134.62 64.008 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 134.62 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d5f4ffdf-69b2-441b-a5c2-15b4cd70c26f")
-		)
-		(pin "2"
-			(uuid "5ce7cd8d-16e7-4eab-b95f-5a3f50c42dd7")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -5526,8 +4789,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 187.96 62.23 90)
+		(lib_id "Device:LED")
+		(at 205.74 62.23 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5536,9 +4799,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4ea2bb95-77f7-4067-9704-c3d9ea7f195f")
-		(property "Reference" "R11"
-			(at 187.96 55.88 90)
+		(uuid "4b706f9d-6846-4440-adb0-fa622ee1251a")
+		(property "Reference" "D9"
+			(at 207.3275 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5547,8 +4810,8 @@
 				)
 			)
 		)
-		(property "Value" "680"
-			(at 187.96 58.42 90)
+		(property "Value" "LED vang"
+			(at 207.3275 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5557,8 +4820,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 187.96 64.008 90)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 205.74 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +4832,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 62.23 0)
+			(at 205.74 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5579,8 +4842,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 187.96 62.23 0)
+		(property "Description" "Light emitting diode"
+			(at 205.74 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5590,24 +4853,57 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "f51ecd6a-2f5f-40ca-ba20-3a3b3f2f2c8e")
+		(property "Sim.Pins" "1=K 2=A"
+			(at 205.74 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C125087"
+			(at 205.74 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 205.74 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "0104f6a7-5333-48ee-807e-55ede243f35e")
+			(uuid "2036c5e0-ed6a-446c-b138-f0cda8066dab")
+		)
+		(pin "1"
+			(uuid "1c7935ba-c05a-48c5-8633-bb77245edb74")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R11")
+					(reference "D9")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 134.62 41.91 90)
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 196.85 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5616,9 +4912,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "52557a11-ccdf-483c-b86f-222f6ae43673")
-		(property "Reference" "R1"
-			(at 134.62 35.56 90)
+		(uuid "4c1d0589-1e2d-4dba-a40b-7c62624e0272")
+		(property "Reference" "R8"
+			(at 196.85 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5627,8 +4923,8 @@
 				)
 			)
 		)
-		(property "Value" "680"
-			(at 134.62 38.1 90)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 196.85 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5637,8 +4933,121 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 134.62 43.688 90)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 196.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 196.85 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 196.85 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 196.85 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 196.85 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a07ea9a7-c4aa-4df0-9eab-bdb4f3b98138")
+		)
+		(pin "1"
+			(uuid "8b185820-503f-453f-9912-60a213502b92")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 205.74 52.07 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d6e3899-35c8-473a-9109-20c216a9752e")
+		(property "Reference" "D8"
+			(at 207.3275 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED xanh"
+			(at 207.3275 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 205.74 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,7 +5058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 41.91 0)
+			(at 205.74 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5659,8 +5068,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 134.62 41.91 0)
+		(property "Description" "Light emitting diode"
+			(at 205.74 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5670,16 +5079,255 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "b948ad05-bf35-4e78-84ff-989b2791a5ff")
+		(property "Sim.Pins" "1=K 2=A"
+			(at 205.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 205.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 205.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "a248b5e1-ff6d-49d9-87c7-812d4fdec811")
+			(uuid "61d48dc7-2a44-44b7-a903-6313a6758552")
+		)
+		(pin "1"
+			(uuid "4025dfaf-f0eb-4aa2-9226-3909a66497b6")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R1")
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 54.61 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "579e7ad8-2adf-46a8-9a00-e6108b24387b")
+		(property "Reference" "C3"
+			(at 58.42 24.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 58.42 26.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 55.5752 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 54.61 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 54.61 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8b0d1673-afe9-4113-9400-485fe12f0b6a")
+		)
+		(pin "1"
+			(uuid "feaff265-a0c4-42a9-b9ea-ed0e4828fdf0")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 144.78 52.07 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57f643a7-0c13-47b3-a99a-788a2ffa5bbc")
+		(property "Reference" "D2"
+			(at 146.3675 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED xanh"
+			(at 146.3675 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 144.78 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "03f92a3a-f35c-4d20-b7d6-f95c9a72d82a")
+		)
+		(pin "1"
+			(uuid "0359087a-ebc1-4a52-8c5d-439257ccdedb")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5844,97 +5492,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 195.58 73.66 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60dee6e7-8685-4fe1-9e2a-e8b748ffa4a0")
-		(property "Reference" "D12"
-			(at 197.1675 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 197.1675 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 195.58 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 195.58 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 195.58 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5532888b-efa2-4dd0-8ad4-f79a95ce60d6")
-		)
-		(pin "1"
-			(uuid "9c1e1a26-f8e5-4f5a-bebe-7e16409035a1")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 99.06 72.39 0)
 		(unit 1)
@@ -6013,8 +5570,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 161.29 73.66 90)
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 162.56 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6023,9 +5580,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "65d6f3bd-ba66-4951-bb2e-0b97569c5626")
-		(property "Reference" "R8"
-			(at 161.29 67.31 90)
+		(uuid "641e34bb-108d-44db-b14d-656cfb079243")
+		(property "Reference" "R6"
+			(at 162.56 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6034,8 +5591,8 @@
 				)
 			)
 		)
-		(property "Value" "680"
-			(at 161.29 69.85 90)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 162.56 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6044,8 +5601,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 161.29 75.438 90)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 162.56 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6055,8 +5612,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 161.29 73.66 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 162.56 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6066,8 +5623,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 161.29 73.66 0)
+		(property "Description" ""
+			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6077,16 +5634,49 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "8ebe4f15-c714-4d8f-a884-7a7e9c350bb4")
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 162.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 162.56 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 162.56 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "b19ae25f-8b46-4457-8d05-f56f945217af")
+			(uuid "9ba00717-359f-4616-865f-cda39aa97db3")
+		)
+		(pin "1"
+			(uuid "246dcabb-0bf7-43d5-bed5-306bb76ce906")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6094,7 +5684,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 138.43 86.36 0)
+		(at 140.97 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6105,7 +5695,7 @@
 		(fields_autoplaced yes)
 		(uuid "7123d7b9-5488-4357-9d25-3722a2134b2d")
 		(property "Reference" "SW2"
-			(at 138.43 78.74 0)
+			(at 140.97 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6115,7 +5705,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 138.43 81.28 0)
+			(at 140.97 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6125,7 +5715,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SW-SMD_L6.1-W3.6-LS7.9"
-			(at 138.43 81.28 0)
+			(at 140.97 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6136,7 +5726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 81.28 0)
+			(at 140.97 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6147,7 +5737,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 138.43 86.36 0)
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6158,7 +5748,18 @@
 			)
 		)
 		(property "LCSC" "C520860"
-			(at 138.43 86.36 0)
+			(at 140.97 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C520860"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,6 +5779,119 @@
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 171.45 52.07 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "737fb8a2-e44d-4746-aa8c-489c6a7c37e6")
+		(property "Reference" "D5"
+			(at 173.0375 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED xanh"
+			(at 173.0375 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 171.45 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 171.45 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 171.45 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 171.45 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 171.45 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d73045d5-0d03-4416-8514-8985292f871d")
+		)
+		(pin "1"
+			(uuid "206947fc-ccef-4e87-b13d-eb2f320ec0e3")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -6263,7 +5977,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 148.59 91.44 0)
+		(at 151.13 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6274,7 +5988,7 @@
 		(fields_autoplaced yes)
 		(uuid "7c9ece00-f484-45c8-a6ca-ff7e9a8cbf99")
 		(property "Reference" "#PWR09"
-			(at 148.59 97.79 0)
+			(at 151.13 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6285,7 +5999,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 96.52 0)
+			(at 151.13 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6295,7 +6009,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 91.44 0)
+			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6306,7 +6020,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 91.44 0)
+			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6317,7 +6031,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 91.44 0)
+			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,7 +6055,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 175.26 87.63 0)
+		(at 177.8 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6352,7 +6066,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e8c10ba-f16b-42eb-aaad-f0a2eaae7e71")
 		(property "Reference" "#PWR010"
-			(at 175.26 93.98 0)
+			(at 177.8 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6363,7 +6077,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 92.71 0)
+			(at 177.8 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6373,7 +6087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 87.63 0)
+			(at 177.8 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6384,7 +6098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 87.63 0)
+			(at 177.8 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6109,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 175.26 87.63 0)
+			(at 177.8 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6418,8 +6132,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 195.58 52.07 180)
+		(lib_id "Device:C")
+		(at 49.53 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6428,29 +6142,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "81593408-6006-41c6-94b6-1d88386c456a")
-		(property "Reference" "D10"
-			(at 197.1675 44.45 0)
+		(uuid "7f817a4b-88da-4759-9626-e93adeb62dd2")
+		(property "Reference" "C2"
+			(at 53.34 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "LED"
-			(at 197.1675 46.99 0)
+		(property "Value" "100nF"
+			(at 53.34 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 195.58 52.07 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 50.4952 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6461,7 +6177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 52.07 0)
+			(at 49.53 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6471,8 +6187,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 195.58 52.07 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 49.53 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,8 +6198,8 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 195.58 52.07 0)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 49.53 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,15 +6210,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "dfef3f5d-a2a0-454f-9384-cffb117a0eba")
+			(uuid "cadeacaa-792b-4785-8c68-b66c09c2cc9c")
 		)
 		(pin "1"
-			(uuid "760766bb-c9bc-4d18-9d78-18b0e8d6fac6")
+			(uuid "c50c26b7-8637-4821-a21c-54794c03d0ef")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D10")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -6653,6 +6369,28 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C5187096"
+			(at 99.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 99.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "e7b8cb75-70b3-4418-8f67-03e881a90920")
 		)
@@ -6717,97 +6455,6 @@
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 195.58 41.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8de6e9e0-c751-4d7d-8e70-c371c68f8959")
-		(property "Reference" "D9"
-			(at 197.1675 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 197.1675 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 195.58 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 195.58 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 195.58 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "43c3ea4d-d66b-4544-951b-dffe55f589d7")
-		)
-		(pin "1"
-			(uuid "3509dfa8-2e87-4017-8766-4063402f414f")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -6886,166 +6533,6 @@
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 187.96 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a73edea-5ab5-4d50-bb70-18a234374c78")
-		(property "Reference" "R10"
-			(at 187.96 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 187.96 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 187.96 53.848 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 187.96 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "50601e5c-93b9-41d2-aebf-077fb67190d3")
-		)
-		(pin "2"
-			(uuid "ca195f92-8d7b-48c4-a6bc-1c92b84e9bc1")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 161.29 41.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a0d6edb2-72a6-4768-b8d1-c736f8edb25b")
-		(property "Reference" "R5"
-			(at 161.29 35.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 161.29 38.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 161.29 43.688 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 161.29 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e86e3722-d6de-4f07-bbfd-bf2065ec5600")
-		)
-		(pin "2"
-			(uuid "f8e3dbd2-ce69-4563-9bf1-efe8c450ca63")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -7177,188 +6664,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 168.91 85.09 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a37ad340-e6a3-4bc4-aa61-6813a3003e9d")
-		(property "Reference" "D13"
-			(at 170.4975 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 170.4975 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 168.91 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 168.91 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 168.91 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "faab822d-f73a-46ae-9302-04647c730fe2")
-		)
-		(pin "1"
-			(uuid "8fc0faad-bb7a-404e-be2d-9e29c6c8002e")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 142.24 73.66 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a71dd5fa-5024-4b25-bb0d-4eda00d224c8")
-		(property "Reference" "D4"
-			(at 143.8275 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 143.8275 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "761acf4d-97f0-4845-be47-fc9faf3cedec")
-		)
-		(pin "1"
-			(uuid "feb363a0-18c7-40bf-b928-69b669319c30")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 96.52 36.83 0)
 		(unit 1)
@@ -7439,7 +6744,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 168.91 73.66 180)
+		(at 144.78 62.23 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7448,9 +6753,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b29c3e9b-347e-4bd8-9895-ff048837245b")
-		(property "Reference" "D8"
-			(at 170.4975 66.04 0)
+		(uuid "af559730-34ef-48b8-8103-fe7292b991fc")
+		(property "Reference" "D3"
+			(at 146.3675 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7459,8 +6764,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 170.4975 68.58 0)
+		(property "Value" "LED xanh"
+			(at 146.3675 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7469,8 +6774,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 168.91 73.66 0)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 144.78 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,7 +6786,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 73.66 0)
+			(at 144.78 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7492,7 +6797,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 168.91 73.66 0)
+			(at 144.78 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7503,7 +6808,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 168.91 73.66 0)
+			(at 144.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 144.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 144.78 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7514,15 +6841,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "768cc591-0fc4-44c4-8942-d982ea468b89")
+			(uuid "98690c43-469a-4e46-9377-1b3d7002b324")
 		)
 		(pin "1"
-			(uuid "452cb178-620f-4e22-b1cc-e1eb5529e6e6")
+			(uuid "2a74b0ef-ca1c-4c98-8239-4543df996214")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D8")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -7607,6 +6934,232 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 196.85 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b40180a0-1b69-4082-b38b-276f96091a4b")
+		(property "Reference" "R7"
+			(at 196.85 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 196.85 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 196.85 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 196.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 196.85 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 196.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 196.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1fcd8958-af98-45d6-a5e4-619ed372a1b0")
+		)
+		(pin "1"
+			(uuid "d6ce9ff8-2844-4062-aced-c24d94b934f8")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 135.89 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "baa95093-a056-4326-ab1b-1bc42e0b97bc")
+		(property "Reference" "R2"
+			(at 135.89 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 135.89 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 135.89 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 135.89 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 135.89 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 135.89 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 135.89 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41c9289c-1036-4924-8578-5ac3cdd0bc92")
+		)
+		(pin "1"
+			(uuid "c72caada-77bf-4294-a3cf-a21ae3a4a5b6")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 87.63 86.36 0)
 		(unit 1)
@@ -7679,97 +7232,6 @@
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 168.91 62.23 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc8f5b8f-1d7a-49ef-be4d-ed4522ad0ab9")
-		(property "Reference" "D7"
-			(at 170.4975 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 170.4975 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 168.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 168.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 168.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3b5390cb-fa15-49a9-aa3a-842f0e65a64d")
-		)
-		(pin "1"
-			(uuid "26449ba8-6878-4210-9733-fa592627ec75")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -7855,88 +7317,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 161.29 62.23 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bda7eee5-903f-4627-b9d3-5dd5cced9de1")
-		(property "Reference" "R7"
-			(at 161.29 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "680"
-			(at 161.29 58.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 161.29 64.008 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 161.29 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a8880ad-52ce-48a6-9a58-511e38f937df")
-		)
-		(pin "2"
-			(uuid "549a2f30-12d8-4aa9-88ee-ebffed128bdd")
-		)
-		(instances
-			(project "MDC_LED_Keychain"
-				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
-		(at 168.91 41.91 180)
+		(at 144.78 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7945,9 +7327,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "be9e28ac-e259-4ba3-8a7e-2f63655b3269")
-		(property "Reference" "D5"
-			(at 170.4975 34.29 0)
+		(uuid "c53ea05c-9da4-42de-949c-51664e91cc6b")
+		(property "Reference" "D1"
+			(at 146.3675 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7956,8 +7338,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 170.4975 36.83 0)
+		(property "Value" "LED xanh"
+			(at 146.3675 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7966,8 +7348,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 168.91 41.91 0)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +7360,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 41.91 0)
+			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7989,7 +7371,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 168.91 41.91 0)
+			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,7 +7382,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 168.91 41.91 0)
+			(at 144.78 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 144.78 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8011,15 +7415,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "8d08827f-dd23-4361-9a10-1d37dbff4078")
+			(uuid "7c10d267-511c-492c-b2e8-9a8329331d41")
 		)
 		(pin "1"
-			(uuid "720af373-b10e-4d35-bcd6-cf6bf9d79567")
+			(uuid "5806ab7c-168f-442e-9b4a-dc5675bcb9a6")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D5")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -8140,6 +7544,119 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 135.89 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c96a474b-bffd-4c01-83ed-9ccd27dd018b")
+		(property "Reference" "R1"
+			(at 135.89 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 135.89 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 135.89 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 135.89 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 135.89 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 135.89 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 135.89 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b17e8dc6-8a09-467e-9dac-7c558c9eae51")
+		)
+		(pin "1"
+			(uuid "d9f3b578-7e4a-4363-b872-f9cd66f935d8")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 44.45 25.4 0)
 		(unit 1)
@@ -8206,6 +7723,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 44.45 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "10a104af-30ee-45ca-a894-66a084dfc928")
 		)
@@ -8223,7 +7751,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 201.93 76.2 0)
+		(at 212.09 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8234,7 +7762,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8ab5700-8ba6-49dd-8da6-85275e66a188")
 		(property "Reference" "#PWR011"
-			(at 201.93 82.55 0)
+			(at 212.09 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8245,7 +7773,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 81.28 0)
+			(at 212.09 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8255,7 +7783,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 76.2 0)
+			(at 212.09 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8266,7 +7794,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 76.2 0)
+			(at 212.09 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8277,7 +7805,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 201.93 76.2 0)
+			(at 212.09 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8378,7 +7906,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 142.24 41.91 180)
+		(at 171.45 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8387,9 +7915,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ebe3dd9a-b47e-43df-912f-c007f475fcef")
-		(property "Reference" "D1"
-			(at 143.8275 34.29 0)
+		(uuid "e8a213a9-1c92-459c-8732-646deebf4c98")
+		(property "Reference" "D4"
+			(at 173.0375 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8398,8 +7926,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 143.8275 36.83 0)
+		(property "Value" "LED xanh"
+			(at 173.0375 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8408,8 +7936,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LED0805-R-RD"
-			(at 142.24 41.91 0)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 171.45 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8420,7 +7948,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 41.91 0)
+			(at 171.45 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8431,7 +7959,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 142.24 41.91 0)
+			(at 171.45 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8442,7 +7970,29 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 41.91 0)
+			(at 171.45 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 171.45 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 171.45 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,15 +8003,128 @@
 			)
 		)
 		(pin "2"
-			(uuid "f7ad1bf5-25c7-411d-aca6-e6f5e9942de8")
+			(uuid "cb727790-0251-4fd5-9293-0a9a2117a5d1")
 		)
 		(pin "1"
-			(uuid "ec868313-c0a2-4293-bd7a-8026729fb9a4")
+			(uuid "908730ab-58bf-42b7-9546-d86441624451")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "D1")
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 196.85 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed03bbe9-ce39-4244-be4a-08946d1f2f1b")
+		(property "Reference" "R9"
+			(at 196.85 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 196.85 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 196.85 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 196.85 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 196.85 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 196.85 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 196.85 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1ca83f8b-525d-4cf6-b1c5-420cf5dff61a")
+		)
+		(pin "1"
+			(uuid "8e6e0c1c-ee3a-4292-bd96-aad22a649c46")
+		)
+		(instances
+			(project "MDC_LED_Keychain"
+				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -8547,8 +8210,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 187.96 41.91 90)
+		(lib_id "Device:LED")
+		(at 205.74 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8557,9 +8220,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f31dae31-d335-428b-b027-beed288fc604")
-		(property "Reference" "R9"
-			(at 187.96 35.56 90)
+		(uuid "edd3556f-af83-4fb7-8bd1-f7a51fec629b")
+		(property "Reference" "D7"
+			(at 207.3275 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8568,8 +8231,8 @@
 				)
 			)
 		)
-		(property "Value" "680"
-			(at 187.96 38.1 90)
+		(property "Value" "LED xanh"
+			(at 207.3275 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8578,8 +8241,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 187.96 43.688 90)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+			(at 205.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8590,7 +8253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 41.91 0)
+			(at 205.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8600,8 +8263,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 187.96 41.91 0)
+		(property "Description" "Light emitting diode"
+			(at 205.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8611,24 +8274,57 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "013067e8-ed6e-4c82-a377-3a394c7c664b")
+		(property "Sim.Pins" "1=K 2=A"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14641"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "2715193e-d437-4088-a554-fdf8b5a3f9de")
+			(uuid "2369aa2a-5ac6-4f0c-98d1-cee791ba9a2e")
+		)
+		(pin "1"
+			(uuid "2e772652-981b-419e-84ed-39619588508a")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R9")
+					(reference "D7")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 187.96 73.66 90)
+		(lib_id "easyeda2kicad:CQ03WAF1001T5E")
+		(at 135.89 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8637,9 +8333,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f99c8ab0-5796-4ef9-98f2-155fcae02cc9")
-		(property "Reference" "R12"
-			(at 187.96 67.31 90)
+		(uuid "f5a93dc2-c6ab-418b-864a-045122b2fbe9")
+		(property "Reference" "R3"
+			(at 135.89 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8648,8 +8344,8 @@
 				)
 			)
 		)
-		(property "Value" "680"
-			(at 187.96 69.85 90)
+		(property "Value" "CQ03WAF1001T5E"
+			(at 135.89 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8658,8 +8354,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 187.96 75.438 90)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 135.89 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8669,8 +8365,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 187.96 73.66 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2765616.pdf"
+			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8680,8 +8376,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 187.96 73.66 0)
+		(property "Description" ""
+			(at 135.89 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8691,16 +8387,49 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "d1c462f1-9309-4875-b622-757ff4fbe2fd")
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 135.89 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CQ03WAF1001T5E"
+			(at 135.89 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2765616"
+			(at 135.89 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "99d29c8d-3fc7-4992-9029-e0d5fce463f1")
+			(uuid "1dc348ec-8043-4d12-8a3e-0642abdb8b52")
+		)
+		(pin "1"
+			(uuid "36b8ec81-30a1-4760-961a-172f32a07d77")
 		)
 		(instances
 			(project "MDC_LED_Keychain"
 				(path "/4fe67816-fbf2-42e4-b485-86465689f61b"
-					(reference "R12")
+					(reference "R3")
 					(unit 1)
 				)
 			)
